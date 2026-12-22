@@ -1,0 +1,23 @@
+.rating {
+  display: flex;
+  gap: 10px;
+
+  @media (max-width: 768px) {
+    gap: 5px;
+  }
+
+  &__star {
+    width: 32px;
+    height: 32px;
+    color: #E3E3E3;
+
+    @media (max-width: 768px) {
+      width: 16px;
+      height: 16px;
+    }
+
+    &--filled {
+      color: #FF6063;
+    }
+  }
+}

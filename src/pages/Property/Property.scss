@@ -1,0 +1,88 @@
+.property {
+  &__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    margin-bottom: 25px;
+
+    @media (max-width: 768px) {
+      flex-direction: column;
+      gap: 0;
+    }
+  }
+
+  &__info {
+    flex: 1;
+    min-width: 0;
+  }
+
+  &__title {
+    color: #FF6063;
+    font-size: 36px;
+    font-weight: 700;
+    margin: 0 0 10px 0;
+
+    @media (max-width: 768px) {
+      font-size: 22px;
+    }
+  }
+
+  &__location {
+    color: #FF6063;
+    font-size: 18px;
+    margin: 0 0 25px 0;
+
+    @media (max-width: 768px) {
+      font-size: 14px;
+    }
+  }
+
+  &__host-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 25px;
+
+    @media (max-width: 768px) {
+      // sur mobile : notation à gauche, hôte à droite, sur toute la largeur
+      width: 100%;
+      flex-direction: row-reverse;
+      flex-wrap: wrap; // sur les très petits écrans (< 260px), les étoiles passent à la ligne au lieu de déborder
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      margin-top: 10px;
+    }
+  }
+
+  &__collapses {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: clamp(20px, 5vw, 76px);
+    align-items: start; // ouvrir une collapse n'étire pas l'autre
+
+    .collapse {
+      margin-bottom: 0; // l'espacement est déjà géré par le gap de la grille
+    }
+
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+      gap: 20px;
+    }
+  }
+
+  &__equipments-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li {
+      margin-bottom: 8px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+    }
+  }
+}

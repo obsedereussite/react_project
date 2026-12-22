@@ -1,0 +1,42 @@
+.header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding-top: clamp(20px, 3vw, 40px);
+  padding-bottom: clamp(20px, 3vw, 40px);
+
+  &__logo {
+    display: flex;
+    text-decoration: none;
+
+    &-img {
+      height: clamp(30px, 9.6vw, 50px);
+      width: auto;
+      object-fit: contain;
+    }
+  }
+
+  &__nav {
+    display: flex;
+    gap: clamp(10px, 3vw, 40px);
+
+    &-link {
+      text-decoration: none;
+      color: #000000;
+      font-size: clamp(12px, 3.2vw, 18px);
+      font-weight: 500;
+      white-space: nowrap;
+
+      @media (max-width: 768px) {
+        text-transform: uppercase;
+      }
+
+      &:hover,
+      &--active {
+        text-decoration: underline;
+      }
+    }
+  }
+}

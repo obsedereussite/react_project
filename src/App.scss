@@ -1,0 +1,27 @@
+// Largeur maxi du contenu et marges latérales partagées par le header et les pages,
+// pour que tout reste aligné quelle que soit la taille de l'écran.
+$content-max-width: 1440px;
+$side-padding: clamp(20px, 6.9vw, 100px);
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  // Garantie : aucun défilement horizontal possible, quel que soit l'appareil.
+  // "hidden" sert de secours pour les anciens navigateurs qui ne connaissent pas "clip".
+  overflow-x: hidden;
+  overflow-x: clip;
+
+  .header,
+  main {
+    width: 100%;
+    max-width: $content-max-width;
+    margin: 0 auto;
+    padding-left: $side-padding;
+    padding-right: $side-padding;
+  }
+
+  main {
+    flex: 1;
+  }
+}

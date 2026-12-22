@@ -1,0 +1,28 @@
+.host {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+
+  &__name {
+    color: #FF6063;
+    font-size: 18px;
+    font-weight: 500;
+    text-align: right;
+
+    @media (max-width: 768px) {
+      font-size: 12px;
+    }
+  }
+
+  &__picture {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+
+    @media (max-width: 768px) {
+      width: 32px;
+      height: 32px;
+    }
+  }
+}

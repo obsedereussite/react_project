@@ -1,0 +1,25 @@
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 25px;
+
+  @media (max-width: 768px) {
+    gap: 5px;
+  }
+
+  &__item {
+    background-color: #FF6063;
+    color: #ffffff;
+    padding: 8px 20px;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+
+    @media (max-width: 768px) {
+      padding: 5px 10px;
+      font-size: 10px;
+      border-radius: 5px;
+    }
+  }
+}
