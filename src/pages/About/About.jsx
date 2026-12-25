@@ -1,6 +1,6 @@
 import Banner from '../../components/Banner/Banner'
 import Collapse from '../../components/Collapse/Collapse'
-import aboutBanner from '../../assets/about-banner.png'
+import aboutBanner from '../../assets/about-section.webp'
 import './About.scss'
 
 const aboutData = [

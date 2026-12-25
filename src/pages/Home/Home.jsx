@@ -1,11 +1,11 @@
 import Banner from '../../components/Banner/Banner'
 import Card from '../../components/Card/Card'
 import logements from '../../data/logements.json'
-import aboutBanner from '../../assets/about-banner.png'
+import homeBanner from '../../assets/home-banner.webp'
 import './Home.scss'
 
 
-//j'ai  importé l'image du fond d'écran du banner en utilisant la variable  about banner
+//j'ai  importé l'image du fond d'écran du banner en utilisant la variable homeBanner
 // je ne   pense pas avoir les bonnes  données pour les logements 
 
 
@@ -14,7 +14,9 @@ function Home() {
   return (
     <main className="home">
       <Banner
-        image={aboutBanner}
+        image={homeBanner}
+        home={true}
+        title={<>Chez vous, <br className="banner__br" />partout et ailleurs</>}
       />
       <section className="home__gallery">
         {logements.map((logement) => (

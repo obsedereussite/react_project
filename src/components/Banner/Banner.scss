@@ -49,6 +49,36 @@
     }
   }
 
+  // le <br> du titre : inactif sur ordinateur (1 ligne), actif sur téléphone (2 lignes)
+  &__br {
+    display: none;
+
+    @media (max-width: 768px) {
+      display: inline;
+    }
+  }
+
+  &--home {
+    .banner__title {
+      // le texte rétrécit sur tablette pour rester sur une seule ligne
+      font-size: clamp(28px, 4.5vw, 48px);
+    }
+
+    @media (max-width: 768px) {
+      // proportions de la maquette mobile (335 x 111)
+      aspect-ratio: 335 / 111;
+      justify-content: flex-start;
+
+      .banner__title {
+        font-size: 24px;
+        line-height: 1;
+        align-self: center;
+        margin-top: 0;
+        padding: 0 16px;
+      }
+    }
+  }
+
   &--about {
     .banner__title {
       display: none;
